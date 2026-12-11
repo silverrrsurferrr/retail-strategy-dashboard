@@ -1,0 +1,15 @@
+fred_id,category,naics
+RSMVPD,Motor vehicles & parts,441
+RSFHFS,Furniture & home furnishings,442
+RSEAS,Electronics & appliances,443
+RSBMGESD,Building materials & garden,444
+RSDBS,Food & beverage stores,445
+RSHPCS,Health & personal care,446
+RSGASS,Gasoline stations,447
+RSCCAS,Clothing & accessories,448
+RSSGHBMS,"Sporting goods, hobby, music & books",451
+RSGCS,General merchandise,452
+RSMSR,Miscellaneous store retailers,453
+RSNSR,Nonstore retailers (e-commerce),454
+RSFSDP,Food services & drinking places,722
+RSAFS,Total retail & food services,44X72

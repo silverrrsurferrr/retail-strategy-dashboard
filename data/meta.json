@@ -1,0 +1,13 @@
+{
+  "retail_through": "2026-10-01",
+  "ecommerce_through": "2026-07-01",
+  "macro_through": {
+    "CPI (all items)": "2026-11-01",
+    "Real disposable personal income ($bn, 2017 dollars)": "2026-10-01",
+    "Personal saving rate (%)": "2026-10-01",
+    "Consumer sentiment (Univ. of Michigan)": "2026-10-01",
+    "Unemployment rate (%)": "2026-11-01"
+  },
+  "built_on": "2026-12-11",
+  "source": "U.S. Census Bureau Monthly Retail Trade Survey and BEA/BLS/UMich series via FRED (St. Louis Fed)"
+}
