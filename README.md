@@ -2,7 +2,7 @@
 
 **An executive dashboard that diagnoses the $8.7 trillion US retail market and sizes growth options for a store-based retailer, built entirely on public Census and Federal Reserve data.**
 
-**[▶ Open the live app](LIVE_URL)** · Built with Python, Streamlit and Plotly · Data: US Census Bureau, BLS, BEA, University of Michigan (via FRED)
+**[▶ Open the live app](https://retail-growth-strategy.streamlit.app)** · Built with Python, Streamlit and Plotly · Data: US Census Bureau, BLS, BEA, University of Michigan (via FRED)
 
 ![Executive summary](docs/executive-summary.png)
 
